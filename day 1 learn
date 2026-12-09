@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Webpage</title>
+</head>
+<body>
+
+    <h1>Welcome to My Website!</h1>
+
+    <h2>About Me</h2>
+    <p>Hello! My name is Jairam.</p>
+    <p>I am learning HTML and Web Development.</p>
+
+    <h2>My Hobbies</h2>
+    <ul>
+        <li>Learning Coding</li>
+        <li>Playing Games</li>
+        <li>Listening to Music</li>
+    </ul>
+
+    <h2>Contact Me</h2>
+    <a href="https://www.google.com">Visit Google</a>
+
+    <br><br>
+
+    <button>Click Me</button>
+
+</body>
+</html>
