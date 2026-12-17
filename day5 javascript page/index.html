@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript on the Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>JavaScript on the Page</h1>
+
+    <h2>1. Button Click</h2>
+    <button onclick="showMessage()">Click Me</button>
+    <p id="message"></p>
+
+    <h2>2. Show and Hide</h2>
+    <button onclick="showText()">Show</button>
+    <button onclick="hideText()">Hide</button>
+    <p id="myText">Welcome to JavaScript!</p>
+
+    <h2>3. Form</h2>
+    <form id="myForm">
+        <input type="text" id="username" placeholder="Enter your name" required>
+        <button type="submit">Submit</button>
+    </form>
+    <p id="result"></p>
+
+    <h2>4. Local Storage</h2>
+    <input type="text" id="saveName" placeholder="Enter your name">
+    <button onclick="saveData()">Save Name</button>
+    <button onclick="getData()">Get Name</button>
+    <p id="savedResult"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
