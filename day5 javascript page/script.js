@@ -1,52 +1,77 @@
 
-// 1. BUTTON CLICK
-function showMessage() {
-    document.getElementById("message").innerHTML =
-        "Hello Jairam! JavaScript is working!";
-}
+// Button Click Event
+let count = 0;
 
-// 2. SHOW AND HIDE
-function showText() {
-    document.getElementById("myText").style.display = "block";
-}
+const clickBtn = document.getElementById("clickBtn");
+const clickResult = document.getElementById("clickResult");
 
-function hideText() {
-    document.getElementById("myText").style.display = "none";
-}
-
-// 3. FORM SUBMISSION
-document.getElementById("myForm").addEventListener("submit", function(event) 
-    event.preventDefault();
-
-    let name = document.getElementById("username").value;
-
-    document.getElementById("result").innerHTML =
-        "Welcome " + name + "! Form submitted successfully.";
+clickBtn.addEventListener("click", function() {
+    count++;
+    clickResult.textContent = "Button clicked " + count + " times!";
 });
 
-// 4. LOCAL STORAGE
-function saveData() {
-    let name = document.getElementById("saveName").value;
 
-    if (name === "") {
-        alert("Please enter your name!");
-        return;
-    }
+// Show and Hide
+const toggleBtn = document.getElementById("toggleBtn");
+const hiddenText = document.getElementById("hiddenText");
 
-    localStorage.setItem("username", name);
-
-    document.getElementById("savedResult").innerHTML =
-        "Name saved successfully!";
-}
-
-function getData() {
-    let name = localStorage.getItem("username");
-
-    if (name) {
-        document.getElementById("savedResult").innerHTML =
-            "Saved Name: " + name;
+toggleBtn.addEventListener("click", function() {
+    if (hiddenText.style.display === "none") {
+        hiddenText.style.display = "block";
     } else {
-        document.getElementById("savedResult").innerHTML =
-            "No name found!";
+        hiddenText.style.display = "none";
+    }
+});
+
+
+// Form Submission
+const myForm = document.getElementById("myForm");
+
+myForm.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const username = document.getElementById("username").value;
+    const email = document.getElementById("email").value;
+
+    localStorage.setItem("username", username);
+    localStorage.setItem("email", email);
+
+    document.getElementById("formResult").textContent =
+        "Form submitted successfully! Welcome " + username;
+
+    displaySavedData();
+
+    myForm.reset();
+});
+
+
+// Display Local Storage Data
+function displaySavedData() {
+    const savedUsername = localStorage.getItem("username");
+
+    if (savedUsername) {
+        document.getElementById("savedName").textContent =
+            "Saved Name: " + savedUsername;
+    } else {
+        document.getElementById("savedName").textContent =
+            "No name saved yet.";
     }
 }
+
+
+// Clear Local Storage
+const clearBtn = document.getElementById("clearBtn");
+
+clearBtn.addEventListener("click", function() {
+    localStorage.removeItem("username");
+    localStorage.removeItem("email");
+
+    document.getElementById("formResult").textContent =
+        "Saved data cleared!";
+
+    displaySavedData();
+});
+
+
+// Load Saved Data When Page Opens
+displaySavedData();
