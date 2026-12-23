@@ -1,97 +1,66 @@
 
 * {
-  margin: 0;
-  padding: 0;
   box-sizing: border-box;
 }
 
 body {
+  margin: 0;
   font-family: Arial, sans-serif;
-  background: #f4f7fc;
-  color: #222;
+  background: #eaf2ff;
 }
 
-.navbar {
-  background: #172554;
-  color: white;
-  padding: 20px 8%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.navbar a {
-  color: white;
-  text-decoration: none;
-  margin-left: 25px;
-}
-
-.profile {
-  background: linear-gradient(135deg, #2563eb, #172554);
-  color: white;
-  padding: 100px 8%;
-  text-align: center;
-}
-
-.profile h1 {
-  font-size: 42px;
-  margin-bottom: 15px;
-}
-
-.profile h2 {
-  margin-bottom: 15px;
-}
-
-.section {
-  padding: 55px 8%;
-  text-align: center;
-}
-
-.section h2 {
-  color: #1d4ed8;
-  margin-bottom: 25px;
-  font-size: 30px;
-}
-
-.section p {
-  line-height: 1.8;
-  font-size: 17px;
-}
-
-.skills {
-  display: flex;
-  justify-content: center;
-  gap: 20px;
-  flex-wrap: wrap;
-}
-
-.skill-card {
+.container {
+  max-width: 450px;
+  margin: 60px auto;
+  padding: 30px;
   background: white;
-  padding: 25px;
-  width: 200px;
   border-radius: 12px;
-  box-shadow: 0 4px 12px #0002;
-  font-weight: bold;
-}
-
-footer {
-  background: #172554;
-  color: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
   text-align: center;
-  padding: 20px;
 }
 
-@media (max-width: 600px) {
-  .navbar {
-    flex-direction: column;
-    gap: 15px;
-  }
+h1 {
+  color: #234e9b;
+  font-size: 26px;
+  margin-bottom: 25px;
+}
 
-  .navbar a {
-    margin: 8px;
-  }
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
 
-  .profile h1 {
-    font-size: 30px;
-  }
+input {
+  padding: 13px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+button {
+  padding: 13px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1746aa;
+}
+
+.result {
+  margin-top: 25px;
+  padding: 15px;
+  background: #e4f8e9;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.result h2 {
+  color: green;
+  text-align: center;
 }
